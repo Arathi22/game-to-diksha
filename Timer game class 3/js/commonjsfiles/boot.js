@@ -107,7 +107,7 @@ Game.boot.prototype={
 		else if(param1 == 14)  //hornbill game3
 		{
 			console.log(param1);
-			this.state.start('preloader_AL_SIM_G7');
+			this.state.start('preloader_grade7_2level1');
 		}
 		else if(param1 == 15)
 		{

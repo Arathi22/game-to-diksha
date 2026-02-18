@@ -38,9 +38,9 @@ var app = {
 
      
         game.state.add('boot',Game.boot);
-        game.state.add('preloader_AL_SIM_G7',Game.preloader_AL_SIM_G7);
+        game.state.add('preloader_grade7_2level1',Game.preloader_grade7_2level1);
         game.state.add('grade7_2level1',Game.grade7_2level1);
-        game.state.add('AL_SIM_G7Score',Game.AL_SIM_G7Score);
+        game.state.add('score',Game.Score);
         game.state.add('Backbutton',Game.Backbutton);
       
 		game.state.start('boot');
